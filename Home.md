@@ -7,6 +7,8 @@
 ```![Text] (URL  Address) <- Adding Image ```
 ***
 
+### Section 1
+
 **Here** are the Learning Logs from the DSFFall 2023 Program.
 
 This is a **weekly Log**, so there is an entry _every week_. 
@@ -21,6 +23,10 @@ This is a **weekly Log**, so there is an entry _every week_.
 [Help Guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) for Writing Learning Log 
 
 ***
+
+### Section 2 
+
+Own Picture
 
 ![Profile Picture](https://github.com/chalkeam/DSF_2023_Fall/blob/main/images/Profile%20Pic.jpg?raw=true)
 
