@@ -4,7 +4,7 @@
 ***
 
 
-Here are the Learning Logs from the DSFFall 2023 Program.
+**Here** are the Learning Logs from the DSFFall 2023 Program.
 
 This is a **weekly Log**, so there is an entry _every week_. 
 
