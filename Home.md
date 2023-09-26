@@ -13,8 +13,9 @@
 
 This is a **weekly Log**, so there is an entry _every week_. 
 
-* Item 1
-* Item 2
+* [FOSS Fall 2023 Schedule](https://foss.cyverse.org/schedule/)
+* [Data Science related resources](https://github.com/ua-data7/LearningResources/wiki)
+* [Data Science trainings resources](https://workshops-uad7.github.io/)
 
 1. Item number 1
 1. Item number 2
