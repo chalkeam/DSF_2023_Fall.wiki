@@ -18,6 +18,7 @@ This is a **weekly Log**, so there is an entry _every week_.
 * [Data Science trainings resources](https://workshops-uad7.github.io/)
 * [Prompt Engineering Basics](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics)
 * [AI Tools Landscape](https://github.com/ua-data7/LearningResources/wiki/AI-Tools-Landscape)
+* [Cyverse Tutorial](https://cyverse-learning-materials.github.io/cyverse_mooc/step1/)
 
 1. Item number 1
 1. Item number 2
