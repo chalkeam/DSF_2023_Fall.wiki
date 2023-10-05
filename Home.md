@@ -23,6 +23,7 @@ This is a **weekly Log**, so there is an entry _every week_.
 1. Item number 1
 1. Item number 2
 1. Item number 3
+1. Token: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
 
 [Help Guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) for Writing Learning Log 
 
