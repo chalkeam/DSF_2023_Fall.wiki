@@ -14,7 +14,7 @@ I would have liked to learn more about how a research object can be protected if
 ### Additional thought 💡:
 I have to start working on a governance operations document for my dissertation to keep up with my data management. I am attaching a link to Week 3's class material below.  
 
-FOSS Week 2 Lesson Notes: **Project Management** [Cyverse Link](https://foss.cyverse.org/02_project_management/)
+FOSS Week 3 Lesson Notes: **Project Management** [Cyverse Link](https://foss.cyverse.org/02_project_management/)
 
 ****
 
