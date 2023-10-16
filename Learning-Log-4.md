@@ -14,7 +14,7 @@ I wish that the instructors had made a table for the apps and tools they mention
 ### Additional thought 💡:
 I need to make a separate repository for my friends and me to share syntax for our respective dissertation projects. I am also attaching a link to Week 4's class material below.  
 
-FOSS Week 2 Lesson Notes: **Documentation and Communication** [Cyverse Link](https://foss.cyverse.org/04_documentation_communication/)
+FOSS Week 4 Lesson Notes: **Documentation and Communication** [Cyverse Link](https://foss.cyverse.org/04_documentation_communication/)
 
 ****
 
