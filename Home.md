@@ -21,6 +21,7 @@ This is a **weekly Log**, so there is an entry _every week_.
 * [Cyverse Tutorial](https://cyverse-learning-materials.github.io/cyverse_mooc/step1/)
 * [HW 3 Make your own page](https://github.com/nordicgiant2/awesome-landing-page)
 * [HW 3 MkDocs](https://www.mkdocs.org/)
+* [HW 5](https://github.com/clizarraga-UAD7/Workshops/wiki/The-Command-Line-Interface-Shell)
 
 1. Item number 1
 1. Item number 2
