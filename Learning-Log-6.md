@@ -1,7 +1,7 @@
 # DSF Fall 2023 Learner Log Entry #6
 
 ### Rose 🌹:
-The highlight from the previous FOSS session was
+The highlight from the previous FOSS session was 
 
 ### Bud 🍃:
 Something that you are looking forward to digging into deeper is
