@@ -13,8 +13,7 @@ I feel that the workshop should have been cut in half as there was so much infor
 ### Additional thought 💡:
 Start working on the capstone project and linking my dissertation project with the project. 
 
-FOSS Week 6 Lesson Notes: **[Reproducibility I: Repeatability](https://foss.cyverse.org/06_reproducibility_i/)** [Cyverse Link](https://foss.cyverse.org/06_reproducibility_i/#defining-reproducibility)
-
+FOSS Week 6 Lesson Notes: **[Reproducibility I: Repeatability](https://foss.cyverse.org/06_reproducibility_i/)** 
 ****
 
 Arushi Chalke
