@@ -12,6 +12,7 @@ I feel that something that could be improved in the workshop is how exactly cont
 
 
 ### Additional thought 💡:
+Work on capstone project this week!
 
 
 FOSS Week 7 Lesson Notes: **Reproducibility II: Containers** [Cyverse Link](https://foss.cyverse.org/07_reproducibility_ii/)
