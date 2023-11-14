@@ -23,7 +23,7 @@ This is a **weekly Log**, so there is an entry _every week_.
 * [HW 3 MkDocs](https://www.mkdocs.org/)
 * [HW 5](https://github.com/clizarraga-UAD7/Workshops/wiki/The-Command-Line-Interface-Shell)
 * [Data Visualization](https://github.com/clizarraga-UAD7/Workshops/wiki/Data-Visualization-with-Python)
-* [AI tools](https://github.com/ua-data7/LearningResources/wiki/AI-Tools-Landscape)
+
 
 1. Item number 1
 1. Item number 2
