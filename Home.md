@@ -25,6 +25,7 @@ This is a **weekly Log**, so there is an entry _every week_.
 * [Data Visualization](https://github.com/clizarraga-UAD7/Workshops/wiki/Data-Visualization-with-Python)
 * [Machine Learning](https://github.com/clizarraga-UAD7/MLWorkshops/wiki)
 * [Example of Linear Regression (Jupiter Notebook)](https://github.com/clizarraga-UAD7/Notebooks/blob/main/OverviewMLAlgorithms.ipynb)
+* [Introduction to Unsupervised Learning Algorithms](https://github.com/clizarraga-UAD7/Notebooks/blob/main/Intro_UnsupervisedLearning.ipynb)
 
 
 1. Item number 1
