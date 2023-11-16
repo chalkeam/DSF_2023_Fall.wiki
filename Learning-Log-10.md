@@ -1,25 +1,27 @@
 # DSF Fall 2023 Learner Log Entry #10
 
 ### Rose 🌹:
-The highlight of the previous FOSS session was trying new AI chatbots and learning how to use them for research! Tyson did a great job teaching us how and when to use AI in research and when it is unethical. Incorporating AI into my research methodologies holds the potential to enhance the efficiency and accuracy of data interpretation. The hands-on sessions allowed me to explore practical applications, fostering a deeper understanding of how AI can complement traditional epidemiological approaches. 
+The highlight of the previous FOSS session was learning more about regression analysis as well as Principal component analysis (PCA). I loved that the fellows got an opportunity to go over the summary of machine learning and then head dive into the different types of algorithms involved with machine learning! I learned between Classification and Regression. Classification is a supervised learning problem that involves predicting a class label and 
+Regression is a Supervised learning problem that involves predicting a numerical label. This will help me later during data analysis for multiple research projects. 
 
 ### Bud 🍃:
-Something that you are looking forward to digging into deeper is acquiring a nuanced understanding of AI applications in data analysis, predictive modeling, and pattern recognition opens up a realm of possibilities for enhancing the depth and precision of my investigations. By incorporating AI tools into my research toolkit, I anticipate streamlining the data collection and analysis processes, thereby accelerating the pace of discovery. The practical knowledge gained during hands-on sessions empowers me to harness AI's potential to uncover subtle correlations and trends within vast datasets. 
+Something that I am looking forward to digging into deeper is how I can practice machine learning using SAS and Python together. I know how to use SAS regularly but I don't have a lot of experience using Python so the first thing I need to do is learn Python to experience machine learning. 
 
 ### Thorn 🌵:
-I wish ChatGPT didn't crash during the FOSS workshop, I was looking forward to learning new tips and tricks on efficiently using ChatGPT. 
+There was so much information that was talked about during this workshop. Like one of the fellows said, the only way you can understand the material is by practice. Carlos did a great job nonetheless explaining the workshop!
+
 
 ### Additional thought 💡:
-Try using Elicit and Notion for research work!
-Link to Elicit: https://elicit.com/?workflow=table-of-papers 
-Link to Notion: https://www.notion.so/product/ai
+Try to use machine learning for one of the research questions. 
+
+Link to Machine-Learning Workshop:https://github.com/clizarraga-UAD7/MLWorkshops/wiki
 
 
 
-FOSS Week 9: **ChatGPT & AI in Research**
+FOSS Week 10: **Overview of Machine Learning**
 
 Arushi Chalke
 
 DSF Fall 2023
 
-Last update: 11/11/2023
+Last update: 11/16/2023
