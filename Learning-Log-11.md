@@ -1,27 +1,27 @@
 # DSF Fall 2023 Learner Log Entry #11
 
 ### Rose 🌹:
-The highlight of the previous FOSS session was learning more about regression analysis as well as Principal component analysis (PCA). I loved that the fellows got an opportunity to go over the summary of machine learning and then head dive into the different types of algorithms involved with machine learning! I learned between Classification and Regression. Classification is a supervised learning problem that involves predicting a class label and 
-Regression is a Supervised learning problem that involves predicting a numerical label. This will help me later during data analysis for multiple research projects. 
+The highlight of the previous FOSS session was learning about High Performance Computing (HPC) which can significantly benefit epidemiology students in various ways. As an epidemiologist student, I often deal with large datasets and complex computational models to analyze and interpret public health trends. HPC provides the computational power and speed required to handle these massive datasets efficiently. This allows epidemiologists to perform complex simulations, run intricate statistical analyses, and process data much faster than traditional computing systems.
 
 ### Bud 🍃:
-Something that I am looking forward to digging into deeper is how I can practice machine learning using SAS and Python together. I know how to use SAS regularly but I don't have a lot of experience using Python so the first thing I need to do is learn Python to experience machine learning. 
+Something that I am looking forward to digging into deeper is how to use HPC to expedite the analysis of data, identify patterns, and model disease spread more rapidly where timely responses to emerging health threats are crucial. Learning HPC will enhance my ability to work with advanced statistical and machine learning techniques, opening up avenues for more sophisticated and accurate analyses in epidemiological research. I look forward to learning more about HPC and how it can help me with my dissertation project data analysis. 
 
 ### Thorn 🌵:
-There was so much information that was talked about during this workshop. Like one of the fellows said, the only way you can understand the material is by practice. Carlos did a great job nonetheless explaining the workshop!
+As an epidemiologist, there's a risk of over-reliance on HPC without a solid understanding of the underlying epidemiological principles. Students must maintain a balance between mastering computational tools and maintaining a robust foundation in epidemiological theory and methods. I am also worried about the initial learning curve associated with HPC. Acquiring proficiency in HPC tools and programming languages can be time-consuming, and it may divert attention from other essential aspects of epidemiological training.
+
 
 
 ### Additional thought 💡:
-Try to use machine learning for one of the research questions. 
+Explore more about HPC 
 
-Link to Machine-Learning Workshop:https://github.com/clizarraga-UAD7/MLWorkshops/wiki
+Link to HPC Workshop Zoom link recording: https://arizona.zoom.us/rec/share/XXSD8p10M4aJXj_DB4dIXGiyl43XLjsM2T0QAcw5GGqqcQRwMQ70_0lI9Eb79OSL.vV5hKOvdiRoNazdE?startTime=1701367409000
 
 
 
-FOSS Week 10: **Overview of Machine Learning**
+FOSS Week 11: **Overview of High Performance Computing (HPC)**
 
 Arushi Chalke
 
 DSF Fall 2023
 
-Last update: 11/16/2023
+Last update: 12/03/2023
